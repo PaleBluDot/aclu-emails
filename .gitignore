@@ -68,6 +68,6 @@ report.*
 
 #Ignore insiders AI rules
 .github/instructions/codacy.instructions.md
-.codacy/codacy.yaml
+.codacy/
 CLAUDE.md
 GEMINI.md
